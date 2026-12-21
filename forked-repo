@@ -1,0 +1,8 @@
+
+
+-s https://api.github.com/repos/afsanrahil2027-wq/mcino-Introduction-to-Git-and-GitHub | ConvertFrom-Json | Select-Object full_name, fork, @{Name='parent_full_name';Expression={$_.parent.full_name}} | Format-List
+
+
+full_name        : afsanrahil2027-wq/mcino-Introduction-to-Git-and-GitHub
+fork             : True
+parent_full_name : ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
